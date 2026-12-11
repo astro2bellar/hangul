@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Throw the ball · My First Hangul</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Noto Sans KR',system-ui,sans-serif;background:#FFF8EF;color:#1F2A44;
+     min-height:100vh;display:flex;flex-direction:column;align-items:center;padding:28px 18px}
+h1{font-size:22px;margin-bottom:4px}
+p.sub{color:#6b7280;margin-bottom:22px;font-size:15px}
+.big{font-size:96px;font-weight:700;color:#E8574B;line-height:1;margin-bottom:18px}
+.big.consonant,.big.double{color:#2F7FD1}.big.final{color:#2E9E6B}.big.story,.big.review,.big.rules{color:#1F2A44;font-size:56px}
+.list{width:100%;max-width:420px;display:flex;flex-direction:column;gap:12px}
+button{all:unset;cursor:pointer;display:flex;align-items:center;gap:14px;background:#fff;border:3px solid #1F2A44;
+       border-radius:18px;padding:14px 18px;box-shadow:0 4px 0 #1F2A44;transition:transform .08s}
+button:active,button.playing{transform:translateY(3px);box-shadow:0 1px 0 #1F2A44}
+button.playing{background:#FFE7E3}
+button[disabled]{opacity:.4;cursor:default}
+.play{width:46px;height:46px;border-radius:50%;background:#E8574B;flex:none;display:flex;align-items:center;justify-content:center}
+.play:after{content:'';border-left:16px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px}
+.ko{font-size:26px;font-weight:700}
+.en{font-size:14px;color:#6b7280}
+footer{margin-top:auto;padding-top:28px;font-size:12px;color:#9ca3af}
+</style></head>
+<body>
+<h1>Throw the ball</h1>
+<p class="sub">Tap to listen and say it out loud!</p>
+<div class="big story">4</div>
+<div class="list">
+<button data-src="../audio/b2_s4_slow.mp3"><span class="play"></span><span><span class="ko">공을 던져요. 강아지가 잡아요!</span><br><span class="en">slowly</span></span></button>
+<button data-src="../audio/b2_s4.mp3"><span class="play"></span><span><span class="ko">공을 던져요. 강아지가 잡아요!</span><br><span class="en">normal speed</span></span></button>
+<button data-src="../audio/b2_s4_l1.mp3"><span class="play"></span><span><span class="ko">공을 던져요.</span><br><span class="en">I throw the ball.</span></span></button>
+<button data-src="../audio/b2_s4_l2.mp3"><span class="play"></span><span><span class="ko">강아지가 잡아요!</span><br><span class="en">The puppy catches it!</span></span></button>
+</div>
+<footer>My First Hangul · Book 2</footer>
+<script>
+let cur=null;
+document.querySelectorAll('button[data-src]').forEach(b=>{
+  const a=new Audio(b.dataset.src);
+  a.addEventListener('error',()=>{b.disabled=true});
+  a.addEventListener('ended',()=>b.classList.remove('playing'));
+  b.addEventListener('click',()=>{
+    if(cur&&cur!==a){cur.pause();cur.currentTime=0;document.querySelectorAll('.playing').forEach(x=>x.classList.remove('playing'))}
+    a.currentTime=0;a.play();b.classList.add('playing');cur=a;
+  });
+});
+</script>
+</body></html>
