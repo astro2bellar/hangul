@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Contrary Little Frog · Little Korean Tales</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Noto Sans KR',system-ui,sans-serif;background:#FFF6EA;color:#23304A;
+     display:flex;flex-direction:column;align-items:center;padding:28px 16px}
+.series{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#6a7896;font-weight:700}
+h1{font-size:26px;margin:6px 0 2px;text-align:center}
+.kt{font-size:30px;font-weight:700;color:#C9561A}
+p.sub{color:#6b7280;margin:10px 0 18px;font-size:15px;text-align:center;max-width:420px}
+h2{font-size:18px;margin:26px 0 10px;width:100%;max-width:460px}
+.list{width:100%;max-width:460px;display:flex;flex-direction:column;gap:12px}
+.words{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;width:100%;max-width:460px}
+button{all:unset;cursor:pointer;display:flex;align-items:center;gap:14px;background:#fff;border:3px solid #23304A;
+       border-radius:18px;padding:12px 16px;box-shadow:0 4px 0 #23304A;transition:transform .08s}
+button:active,button.playing{transform:translateY(3px);box-shadow:0 1px 0 #23304A}
+button.playing{background:#FFE6D2}
+button[disabled]{opacity:.4;cursor:default}
+.play{width:42px;height:42px;border-radius:50%;background:#F08A3C;flex:none;display:flex;align-items:center;justify-content:center}
+.play:after{content:'';border-left:15px solid #fff;border-top:9px solid transparent;border-bottom:9px solid transparent;margin-left:4px}
+.pg{font-size:13px;color:#C9561A;font-weight:700}
+.tx{font-size:15px;line-height:1.6}
+.all{background:#23304A;color:#fff;justify-content:center;font-weight:700;font-size:17px}
+.all .play{background:#F08A3C}
+.w{flex-direction:column;gap:2px;padding:10px 6px;text-align:center}
+.w b{font-size:26px} .w i{font-style:normal;font-size:13px;color:#C9561A;font-weight:700} .w span{font-size:12px;color:#6b7280}
+footer{margin-top:30px;font-size:12px;color:#9ca3af;text-align:center}
+</style></head>
+<body>
+<div class="series">Little Korean Tales · Book 4</div>
+<h1>The Contrary Little Frog</h1>
+<div class="kt">청개구리</div>
+<p class="sub">Listen to the story in Korean. Turn the pages of your book along with the voice, or tap a page to hear just that part.</p>
+<div class="list"><button class="all" id="all"><span class="play"></span>Play the whole story</button>
+<button data-story="1" data-src="audio/title.mp3"><span class="play"></span><span class="tx"><b>청개구리</b></span></button><button data-story="1" data-src="audio/p01.mp3"><span class="play"></span><span><span class="pg">Page 5</span><br><span class="tx">옛날 옛날, 강가에 엄마 개구리와 작은 초록 아들 개구리가 살았어요. 아들 개구리는 귀엽고 똑똑했지만 이상한 버릇이 하나 있었어요. 무엇이든 거꾸로 했거든요!</span></span></button><button data-story="1" data-src="audio/p02.mp3"><span class="play"></span><span><span class="pg">Page 7</span><br><span class="tx">산에 가서 놀아라. 엄마가 말하면 아들 개구리는 강에 가서 놀았어요. 그럼 강에 가서 놀아라. 엄마가 말하면 깡충깡충 산으로 갔어요!</span></span></button><button data-story="1" data-src="audio/p03.mp3"><span class="play"></span><span><span class="pg">Page 9</span><br><span class="tx">개굴개굴 해 보렴. 엄마가 말했어요. 아들 개구리는 볼을 빵빵하게 부풀렸어요. 굴개, 굴개!</span></span></button><button data-story="1" data-src="audio/p04.mp3"><span class="play"></span><span><span class="pg">Page 11</span><br><span class="tx">해 지기 전에 들어오너라. 엄마가 말하면 아들 개구리는 별이 뜰 때까지 밖에서 놀았어요. 엄마 개구리는 한숨을 쉬었어요. 너를 어쩌면 좋니?</span></span></button><button data-story="1" data-src="audio/p05.mp3"><span class="play"></span><span><span class="pg">Page 13</span><br><span class="tx">세월이 흘렀어요. 아들 개구리는 쑥쑥 컸지만 여전히 무엇이든 거꾸로 했어요. 엄마 개구리는 늙고 지쳤어요. 그러던 어느 날, 엄마 개구리가 많이 아팠어요.</span></span></button><button data-story="1" data-src="audio/p06.mp3"><span class="play"></span><span><span class="pg">Page 15</span><br><span class="tx">엄마 개구리는 생각했어요. 나는 햇볕 좋은 산에서 쉬고 싶은데, 우리 아들은 언제나 반대로 하니까. 그래서 이렇게 말했어요. 엄마가 떠나면 강가에서 쉬게 해 다오.</span></span></button><button data-story="1" data-src="audio/p07.mp3"><span class="play"></span><span><span class="pg">Page 17</span><br><span class="tx">얼마 뒤, 엄마 개구리는 세상을 떠났어요. 아들 개구리는 울고 또 울었어요. 엄마 말을 한 번도 안 들었어. 엄마, 정말 미안해요.</span></span></button><button data-story="1" data-src="audio/p08.mp3"><span class="play"></span><span><span class="pg">Page 19</span><br><span class="tx">이번에는 엄마 말씀대로 꼭 할 거야. 아들 개구리는 다짐했어요. 그래서 강가에 엄마의 쉼터를 만들고, 둘레에 부드러운 풀과 작은 꽃을 심었어요.</span></span></button><button data-story="1" data-src="audio/p09.mp3"><span class="play"></span><span><span class="pg">Page 21</span><br><span class="tx">여름이 오자 비가 내렸어요. 비가 내리고 또 내렸어요. 강물이 점점 점점 불어났어요.</span></span></button><button data-story="1" data-src="audio/p10.mp3"><span class="play"></span><span><span class="pg">Page 23</span><br><span class="tx">아들 개구리는 너무 걱정이 되었어요. 엄마 쉼터가 떠내려가면 어떡해! 아들 개구리는 밤새도록 비를 맞으며 강가에 앉아 울었어요. 개굴개굴, 개굴개굴!</span></span></button><button data-story="1" data-src="audio/p11.mp3"><span class="play"></span><span><span class="pg">Page 25</span><br><span class="tx">그래서 지금도 비가 오면 청개구리들이 저렇게 크게 운대요. 강가에 있는 엄마가 걱정되어서요.</span></span></button><button data-story="1" data-src="audio/p12.mp3"><span class="play"></span><span><span class="pg">Page 27</span><br><span class="tx">그래서 한국에서는 아이가 말을 거꾸로만 들으면 사람들이 웃으며 이렇게 말해요. 이 청개구리야! 여러분도 가끔 청개구리가 되나요?</span></span></button></div>
+<h2>Korean words from the story</h2>
+<div class="words"><button class="w" data-src="audio/w1.mp3"><b>개구리</b><i>gaeguri</i><span>frog</span></button><button class="w" data-src="audio/w2.mp3"><b>엄마</b><i>eomma</i><span>mom</span></button><button class="w" data-src="audio/w3.mp3"><b>산</b><i>san</i><span>mountain</span></button><button class="w" data-src="audio/w4.mp3"><b>강</b><i>gang</i><span>river</span></button><button class="w" data-src="audio/w5.mp3"><b>비</b><i>bi</i><span>rain</span></button><button class="w" data-src="audio/w6.mp3"><b>개굴개굴</b><i>gaegul-gaegul</i><span>ribbit ribbit</span></button></div>
+<footer>Little Korean Tales · Ganada Kids</footer>
+<script>
+const btns=[...document.querySelectorAll('button[data-src]')];let cur=null,queue=[];
+function stop(){if(cur){cur.pause();cur.currentTime=0}btns.forEach(x=>x.classList.remove('playing'))}
+function play(b,next){stop();const a=b._a;a.currentTime=0;a.play();b.classList.add('playing');cur=a;
+  a.onended=()=>{b.classList.remove('playing');if(next&&queue.length)play(queue.shift(),true)}}
+btns.forEach(b=>{b._a=new Audio(b.dataset.src);b._a.addEventListener('error',()=>{b.disabled=true});
+  b.addEventListener('click',()=>{queue=[];play(b,false)})});
+document.getElementById('all').addEventListener('click',()=>{queue=btns.filter(b=>b.dataset.story);play(queue.shift(),true)});
+</script>
+</body></html>

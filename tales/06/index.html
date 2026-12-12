@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Sun and the Moon · Little Korean Tales</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Noto Sans KR',system-ui,sans-serif;background:#FFF6EA;color:#23304A;
+     display:flex;flex-direction:column;align-items:center;padding:28px 16px}
+.series{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#6a7896;font-weight:700}
+h1{font-size:26px;margin:6px 0 2px;text-align:center}
+.kt{font-size:30px;font-weight:700;color:#C9561A}
+p.sub{color:#6b7280;margin:10px 0 18px;font-size:15px;text-align:center;max-width:420px}
+h2{font-size:18px;margin:26px 0 10px;width:100%;max-width:460px}
+.list{width:100%;max-width:460px;display:flex;flex-direction:column;gap:12px}
+.words{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;width:100%;max-width:460px}
+button{all:unset;cursor:pointer;display:flex;align-items:center;gap:14px;background:#fff;border:3px solid #23304A;
+       border-radius:18px;padding:12px 16px;box-shadow:0 4px 0 #23304A;transition:transform .08s}
+button:active,button.playing{transform:translateY(3px);box-shadow:0 1px 0 #23304A}
+button.playing{background:#FFE6D2}
+button[disabled]{opacity:.4;cursor:default}
+.play{width:42px;height:42px;border-radius:50%;background:#F08A3C;flex:none;display:flex;align-items:center;justify-content:center}
+.play:after{content:'';border-left:15px solid #fff;border-top:9px solid transparent;border-bottom:9px solid transparent;margin-left:4px}
+.pg{font-size:13px;color:#C9561A;font-weight:700}
+.tx{font-size:15px;line-height:1.6}
+.all{background:#23304A;color:#fff;justify-content:center;font-weight:700;font-size:17px}
+.all .play{background:#F08A3C}
+.w{flex-direction:column;gap:2px;padding:10px 6px;text-align:center}
+.w b{font-size:26px} .w i{font-style:normal;font-size:13px;color:#C9561A;font-weight:700} .w span{font-size:12px;color:#6b7280}
+footer{margin-top:30px;font-size:12px;color:#9ca3af;text-align:center}
+</style></head>
+<body>
+<div class="series">Little Korean Tales · Book 6</div>
+<h1>The Sun and the Moon</h1>
+<div class="kt">해님 달님</div>
+<p class="sub">Listen to the story in Korean. Turn the pages of your book along with the voice, or tap a page to hear just that part.</p>
+<div class="list"><button class="all" id="all"><span class="play"></span>Play the whole story</button>
+<button data-story="1" data-src="audio/title.mp3"><span class="play"></span><span class="tx"><b>해님 달님</b></span></button><button data-story="1" data-src="audio/p01.mp3"><span class="play"></span><span><span class="pg">Page 5</span><br><span class="tx">옛날 옛날, 산 아래 작은 집에 엄마와 오누이가 살았어요. 엄마는 날마다 고개를 넘어 부잣집에 가서 떡을 만드는 일을 했어요.</span></span></button><button data-story="1" data-src="audio/p02.mp3"><span class="play"></span><span><span class="pg">Page 7</span><br><span class="tx">어느 저녁, 엄마는 아이들에게 줄 떡을 바구니에 담아 집으로 돌아가고 있었어요. 첫 번째 고개에 이르자 호랑이가 불쑥 나타났어요. 떡 하나 주면 지나가게 해 주지!</span></span></button><button data-story="1" data-src="audio/p03.mp3"><span class="play"></span><span><span class="pg">Page 9</span><br><span class="tx">엄마는 떡 하나를 주었어요. 그런데 다음 고개에 또 호랑이가 있었어요. 떡 하나 더 줘! 다음 고개에서도, 그다음 고개에서도 호랑이는 떡을 달라고 했어요. 마침내 바구니가 텅 비었어요.</span></span></button><button data-story="1" data-src="audio/p04.mp3"><span class="play"></span><span><span class="pg">Page 11</span><br><span class="tx">그러자 호랑이가 엄마의 하얀 머릿수건을 휙 낚아챘어요. 이제 너희 아이들을 만나러 가야지! 호랑이는 오두막을 향해 쏜살같이 달려갔어요. 엄마도 있는 힘껏 뒤쫓아 갔지만 호랑이가 훨씬 빨랐어요.</span></span></button><button data-story="1" data-src="audio/p05.mp3"><span class="play"></span><span><span class="pg">Page 13</span><br><span class="tx">똑똑. 얘들아, 문 열어라. 엄마다! 오빠가 귀를 기울였어요. 목소리가 이상한데요. 바람을 맞아서 감기에 걸렸단다. 호랑이가 가느다란 목소리로 말했어요.</span></span></button><button data-story="1" data-src="audio/p06.mp3"><span class="play"></span><span><span class="pg">Page 15</span><br><span class="tx">손을 보여 주세요. 오빠가 말했어요. 문풍지 구멍으로 털이 북슬북슬하고 줄무늬가 있는 커다란 발이 쑥 들어왔어요! 엄마 손이 아니야! 아이들은 뒷문으로 빠져나가 우물가의 키 큰 나무 위로 올라갔어요.</span></span></button><button data-story="1" data-src="audio/p07.mp3"><span class="play"></span><span><span class="pg">Page 17</span><br><span class="tx">호랑이가 나와서 나무 위를 올려다보았어요. 거기 어떻게 올라갔니? 오빠가 꾀를 냈어요. 손에 기름을 바르고 올라왔지요! 호랑이가 따라 해 보았어요. 미끌, 주르륵, 쿵!</span></span></button><button data-story="1" data-src="audio/p08.mp3"><span class="play"></span><span><span class="pg">Page 19</span><br><span class="tx">동생이 키득키득 웃었어요. 바보 호랑이, 도끼로 찍고 올라오면 되잖아! 아차! 호랑이가 도끼를 들었어요. 쿵, 쿵! 호랑이는 점점 높이 올라왔어요.</span></span></button><button data-story="1" data-src="audio/p09.mp3"><span class="play"></span><span><span class="pg">Page 21</span><br><span class="tx">아이들은 하늘을 올려다보았어요. 하느님, 튼튼한 동아줄을 내려 주세요! 그러자 반짝이는 동아줄이 내려왔어요. 아이들은 줄을 꼭 붙잡았고, 위로, 위로, 하늘 높이 올라갔어요!</span></span></button><button data-story="1" data-src="audio/p10.mp3"><span class="play"></span><span><span class="pg">Page 23</span><br><span class="tx">나한테도 줄을 내려 주세요! 호랑이가 소리쳤어요. 그러자 낡고 썩은 줄이 내려왔어요. 호랑이가 줄을 타고 올라가는데, 뚝! 호랑이는 수수밭으로 데굴데굴 떨어졌어요. 그러고는 산속으로 달아나 다시는 나타나지 않았어요.</span></span></button><button data-story="1" data-src="audio/p11.mp3"><span class="play"></span><span><span class="pg">Page 25</span><br><span class="tx">하늘에서 오빠는 달이 되고, 동생은 해가 되었어요. 동생은 부끄럼을 많이 타서, 아무도 쳐다보지 못하게 눈부시게 환히 빛난대요.</span></span></button><button data-story="1" data-src="audio/p12.mp3"><span class="play"></span><span><span class="pg">Page 27</span><br><span class="tx">엄마는요? 엄마는 무사히 집으로 돌아왔어요. 아침마다 해가 된 딸에게 손을 흔들고, 밤마다 달이 된 아들에게 손을 흔들었어요. 하늘을 보세요! 여러분도 손을 흔들어 볼래요?</span></span></button></div>
+<h2>Korean words from the story</h2>
+<div class="words"><button class="w" data-src="audio/w1.mp3"><b>떡</b><i>tteok</i><span>rice cake</span></button><button class="w" data-src="audio/w2.mp3"><b>나무</b><i>namu</i><span>tree</span></button><button class="w" data-src="audio/w3.mp3"><b>오빠</b><i>oppa</i><span>big brother (said by a girl)</span></button><button class="w" data-src="audio/w4.mp3"><b>하늘</b><i>haneul</i><span>sky</span></button><button class="w" data-src="audio/w5.mp3"><b>달</b><i>dal</i><span>moon</span></button><button class="w" data-src="audio/w6.mp3"><b>해</b><i>hae</i><span>sun</span></button></div>
+<footer>Little Korean Tales · Ganada Kids</footer>
+<script>
+const btns=[...document.querySelectorAll('button[data-src]')];let cur=null,queue=[];
+function stop(){if(cur){cur.pause();cur.currentTime=0}btns.forEach(x=>x.classList.remove('playing'))}
+function play(b,next){stop();const a=b._a;a.currentTime=0;a.play();b.classList.add('playing');cur=a;
+  a.onended=()=>{b.classList.remove('playing');if(next&&queue.length)play(queue.shift(),true)}}
+btns.forEach(b=>{b._a=new Audio(b.dataset.src);b._a.addEventListener('error',()=>{b.disabled=true});
+  b.addEventListener('click',()=>{queue=[];play(b,false)})});
+document.getElementById('all').addEventListener('click',()=>{queue=btns.filter(b=>b.dataset.story);play(queue.shift(),true)});
+</script>
+</body></html>

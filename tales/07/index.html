@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Grateful Magpie · Little Korean Tales</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Noto Sans KR',system-ui,sans-serif;background:#FFF6EA;color:#23304A;
+     display:flex;flex-direction:column;align-items:center;padding:28px 16px}
+.series{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#6a7896;font-weight:700}
+h1{font-size:26px;margin:6px 0 2px;text-align:center}
+.kt{font-size:30px;font-weight:700;color:#C9561A}
+p.sub{color:#6b7280;margin:10px 0 18px;font-size:15px;text-align:center;max-width:420px}
+h2{font-size:18px;margin:26px 0 10px;width:100%;max-width:460px}
+.list{width:100%;max-width:460px;display:flex;flex-direction:column;gap:12px}
+.words{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;width:100%;max-width:460px}
+button{all:unset;cursor:pointer;display:flex;align-items:center;gap:14px;background:#fff;border:3px solid #23304A;
+       border-radius:18px;padding:12px 16px;box-shadow:0 4px 0 #23304A;transition:transform .08s}
+button:active,button.playing{transform:translateY(3px);box-shadow:0 1px 0 #23304A}
+button.playing{background:#FFE6D2}
+button[disabled]{opacity:.4;cursor:default}
+.play{width:42px;height:42px;border-radius:50%;background:#F08A3C;flex:none;display:flex;align-items:center;justify-content:center}
+.play:after{content:'';border-left:15px solid #fff;border-top:9px solid transparent;border-bottom:9px solid transparent;margin-left:4px}
+.pg{font-size:13px;color:#C9561A;font-weight:700}
+.tx{font-size:15px;line-height:1.6}
+.all{background:#23304A;color:#fff;justify-content:center;font-weight:700;font-size:17px}
+.all .play{background:#F08A3C}
+.w{flex-direction:column;gap:2px;padding:10px 6px;text-align:center}
+.w b{font-size:26px} .w i{font-style:normal;font-size:13px;color:#C9561A;font-weight:700} .w span{font-size:12px;color:#6b7280}
+footer{margin-top:30px;font-size:12px;color:#9ca3af;text-align:center}
+</style></head>
+<body>
+<div class="series">Little Korean Tales · Book 7</div>
+<h1>The Grateful Magpie</h1>
+<div class="kt">은혜 갚은 까치</div>
+<p class="sub">Listen to the story in Korean. Turn the pages of your book along with the voice, or tap a page to hear just that part.</p>
+<div class="list"><button class="all" id="all"><span class="play"></span>Play the whole story</button>
+<button data-story="1" data-src="audio/title.mp3"><span class="play"></span><span class="tx"><b>은혜 갚은 까치</b></span></button><button data-story="1" data-src="audio/p01.mp3"><span class="play"></span><span><span class="pg">Page 5</span><br><span class="tx">옛날 옛날, 한 젊은 선비가 임금님이 여는 과거 시험을 보러 서울로 길을 떠났어요. 선비는 등에 활을 메고 여러 날 동안 산을 넘고 또 넘었어요.</span></span></button><button data-story="1" data-src="audio/p02.mp3"><span class="play"></span><span><span class="pg">Page 7</span><br><span class="tx">숲속에서 새들이 울부짖는 소리가 들렸어요. 깍! 깍! 깍! 높은 나무 위 둥지에 아기 까치들이 있었어요. 그런데 커다란 뱀 한 마리가 아기 까치들을 향해 스르르 올라가고 있었어요!</span></span></button><button data-story="1" data-src="audio/p03.mp3"><span class="play"></span><span><span class="pg">Page 9</span><br><span class="tx">선비는 재빨리 화살을 쏘았어요. 탁! 화살이 뱀 바로 옆 나뭇가지에 꽂혔어요. 뱀은 쿵 하고 땅에 떨어지더니 쉭쉭 화를 내며 덤불 속으로 사라졌어요.</span></span></button><button data-story="1" data-src="audio/p04.mp3"><span class="play"></span><span><span class="pg">Page 11</span><br><span class="tx">까치들이 선비 둘레를 날며 고맙다고 노래했어요. 천만에, 작은 친구들아. 선비는 다시 길을 떠났어요.</span></span></button><button data-story="1" data-src="audio/p05.mp3"><span class="play"></span><span><span class="pg">Page 13</span><br><span class="tx">그날 밤, 선비는 어두운 숲에서 길을 잃었어요. 그때 저 멀리 불빛이 보였어요. 외딴집에서 하얀 옷을 입은 여인이 문을 열어 주었어요. 하룻밤 묵어 가세요.</span></span></button><button data-story="1" data-src="audio/p06.mp3"><span class="play"></span><span><span class="pg">Page 15</span><br><span class="tx">한밤중에 선비가 눈을 떴어요. 몸을 꼼짝할 수가 없었어요! 하얀 옷의 여인은 간데없고, 커다란 뱀이 선비를 칭칭 감고 있었어요. 오늘 낮에 네가 내 저녁밥을 망쳐 놓았지! 이제 너는 여기서 못 나간다.</span></span></button><button data-story="1" data-src="audio/p07.mp3"><span class="play"></span><span><span class="pg">Page 17</span><br><span class="tx">제발 보내 주시오. 선비가 빌었어요. 뱀이 잠시 생각했어요. 산 위에 오래된 절이 있는데, 거기 종이 하나 있다. 날이 밝기 전에 그 종이 세 번 울리면 너를 보내 주마.</span></span></button><button data-story="1" data-src="audio/p08.mp3"><span class="play"></span><span><span class="pg">Page 19</span><br><span class="tx">하지만 그 절은 오래전부터 텅 비어 있었어요. 종을 칠 사람이 아무도 없었지요. 선비는 눈을 감았어요. 밤은 점점 더 깊어 갔어요.</span></span></button><button data-story="1" data-src="audio/p09.mp3"><span class="play"></span><span><span class="pg">Page 21</span><br><span class="tx">그런데 날이 밝기 직전, 댕! 댕! 댕! 산 위에서 종이 세 번 울렸어요. 뱀의 눈이 휘둥그레졌어요.</span></span></button><button data-story="1" data-src="audio/p10.mp3"><span class="play"></span><span><span class="pg">Page 23</span><br><span class="tx">종이 울렸으니 약속을 지켜야지. 뱀은 천천히 선비를 풀어 주고 숲속으로 스르르 사라졌어요. 선비는 있는 힘을 다해 산 위로 달려갔어요.</span></span></button><button data-story="1" data-src="audio/p11.mp3"><span class="play"></span><span><span class="pg">Page 25</span><br><span class="tx">종 아래에는 까치 엄마 아빠가 지친 채 앉아 있었어요. 깃털은 온통 헝클어지고 머리는 어질어질했어요. 무거운 종을 울리려고 온 힘을 다해 몇 번이고 종에 부딪쳤던 거예요.</span></span></button><button data-story="1" data-src="audio/p12.mp3"><span class="play"></span><span><span class="pg">Page 27</span><br><span class="tx">선비는 진심으로 고맙다고 인사했어요. 그리고 과거 시험에 당당히 합격했어요. 그래서 지금도 한국 사람들은 말한대요. 아침에 까치가 울면 반가운 소식이 온다고요.</span></span></button></div>
+<h2>Korean words from the story</h2>
+<div class="words"><button class="w" data-src="audio/w1.mp3"><b>선비</b><i>seonbi</i><span>scholar</span></button><button class="w" data-src="audio/w2.mp3"><b>활</b><i>hwal</i><span>bow</span></button><button class="w" data-src="audio/w3.mp3"><b>둥지</b><i>dungji</i><span>nest</span></button><button class="w" data-src="audio/w4.mp3"><b>뱀</b><i>baem</i><span>snake</span></button><button class="w" data-src="audio/w5.mp3"><b>까치</b><i>kkachi</i><span>magpie</span></button><button class="w" data-src="audio/w6.mp3"><b>종</b><i>jong</i><span>bell</span></button></div>
+<footer>Little Korean Tales · Ganada Kids</footer>
+<script>
+const btns=[...document.querySelectorAll('button[data-src]')];let cur=null,queue=[];
+function stop(){if(cur){cur.pause();cur.currentTime=0}btns.forEach(x=>x.classList.remove('playing'))}
+function play(b,next){stop();const a=b._a;a.currentTime=0;a.play();b.classList.add('playing');cur=a;
+  a.onended=()=>{b.classList.remove('playing');if(next&&queue.length)play(queue.shift(),true)}}
+btns.forEach(b=>{b._a=new Audio(b.dataset.src);b._a.addEventListener('error',()=>{b.disabled=true});
+  b.addEventListener('click',()=>{queue=[];play(b,false)})});
+document.getElementById('all').addEventListener('click',()=>{queue=btns.filter(b=>b.dataset.story);play(queue.shift(),true)});
+</script>
+</body></html>

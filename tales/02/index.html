@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Grandma’s Red Bean Porridge · Little Korean Tales</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Noto Sans KR',system-ui,sans-serif;background:#FFF6EA;color:#23304A;
+     display:flex;flex-direction:column;align-items:center;padding:28px 16px}
+.series{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#6a7896;font-weight:700}
+h1{font-size:26px;margin:6px 0 2px;text-align:center}
+.kt{font-size:30px;font-weight:700;color:#C9561A}
+p.sub{color:#6b7280;margin:10px 0 18px;font-size:15px;text-align:center;max-width:420px}
+h2{font-size:18px;margin:26px 0 10px;width:100%;max-width:460px}
+.list{width:100%;max-width:460px;display:flex;flex-direction:column;gap:12px}
+.words{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;width:100%;max-width:460px}
+button{all:unset;cursor:pointer;display:flex;align-items:center;gap:14px;background:#fff;border:3px solid #23304A;
+       border-radius:18px;padding:12px 16px;box-shadow:0 4px 0 #23304A;transition:transform .08s}
+button:active,button.playing{transform:translateY(3px);box-shadow:0 1px 0 #23304A}
+button.playing{background:#FFE6D2}
+button[disabled]{opacity:.4;cursor:default}
+.play{width:42px;height:42px;border-radius:50%;background:#F08A3C;flex:none;display:flex;align-items:center;justify-content:center}
+.play:after{content:'';border-left:15px solid #fff;border-top:9px solid transparent;border-bottom:9px solid transparent;margin-left:4px}
+.pg{font-size:13px;color:#C9561A;font-weight:700}
+.tx{font-size:15px;line-height:1.6}
+.all{background:#23304A;color:#fff;justify-content:center;font-weight:700;font-size:17px}
+.all .play{background:#F08A3C}
+.w{flex-direction:column;gap:2px;padding:10px 6px;text-align:center}
+.w b{font-size:26px} .w i{font-style:normal;font-size:13px;color:#C9561A;font-weight:700} .w span{font-size:12px;color:#6b7280}
+footer{margin-top:30px;font-size:12px;color:#9ca3af;text-align:center}
+</style></head>
+<body>
+<div class="series">Little Korean Tales · Book 2</div>
+<h1>Grandma’s Red Bean Porridge</h1>
+<div class="kt">팥죽 할머니와 호랑이</div>
+<p class="sub">Listen to the story in Korean. Turn the pages of your book along with the voice, or tap a page to hear just that part.</p>
+<div class="list"><button class="all" id="all"><span class="play"></span>Play the whole story</button>
+<button data-story="1" data-src="audio/title.mp3"><span class="play"></span><span class="tx"><b>팥죽 할머니와 호랑이</b></span></button><button data-story="1" data-src="audio/p01.mp3"><span class="play"></span><span><span class="pg">Page 5</span><br><span class="tx">옛날 옛날, 산 아래 작은 집에 마음씨 고운 할머니가 살았어요. 할머니는 여름 내내 팥밭에서 풀을 뽑으며 팥에게 노래를 불러 주었어요.</span></span></button><button data-story="1" data-src="audio/p02.mp3"><span class="play"></span><span><span class="pg">Page 7</span><br><span class="tx">어느 날, 커다란 호랑이가 불쑥 나타났어요. 할머니, 배고파. 할머니를 잡아먹어야겠다! 할머니는 얼른 꾀를 냈어요. 잠깐! 팥을 거두면 동짓날 팥죽을 쑬 테니, 그때 와서 팥죽도 먹고 나도 먹으렴.</span></span></button><button data-story="1" data-src="audio/p03.mp3"><span class="play"></span><span><span class="pg">Page 9</span><br><span class="tx">팥죽도 먹고 할머니도 먹는다고? 좋아! 호랑이는 돌아갔어요. 가을에 할머니는 팥을 거두었어요. 그리고 겨울이 와서 일 년 중 밤이 가장 긴 동짓날이 되었어요. 할머니는 커다란 솥에 팥죽을 쑤며 엉엉 울었어요. 오늘 밤 호랑이가 온다네.</span></span></button><button data-story="1" data-src="audio/p04.mp3"><span class="play"></span><span><span class="pg">Page 11</span><br><span class="tx">데굴데굴! 반질반질한 알밤이 굴러 들어왔어요. 할머니, 왜 울어요? 할머니가 호랑이 이야기를 하자 알밤이 말했어요. 팥죽 한 그릇 주면 도와줄게요. 알밤은 팥죽을 먹고 아궁이 속에 숨었어요.</span></span></button><button data-story="1" data-src="audio/p05.mp3"><span class="play"></span><span><span class="pg">Page 13</span><br><span class="tx">다음에는 자라와 뾰족한 송곳이 왔어요. 할머니, 왜 울어요? 자라와 송곳도 팥죽을 한 그릇씩 먹었어요. 자라는 물 항아리 속에, 송곳은 문 옆 짚더미 속에 숨었어요.</span></span></button><button data-story="1" data-src="audio/p06.mp3"><span class="play"></span><span><span class="pg">Page 15</span><br><span class="tx">그다음엔 물컹물컹한 쇠똥과 무거운 맷돌이 왔어요. 우리도 도울게요! 후루룩 후루룩. 쇠똥은 마당에 납작 엎드렸고, 맷돌은 대문 지붕 위로 올라가 앉았어요.</span></span></button><button data-story="1" data-src="audio/p07.mp3"><span class="play"></span><span><span class="pg">Page 17</span><br><span class="tx">마지막으로 커다란 멍석과 나무 지게가 왔어요. 할머니, 울지 마세요. 우리가 있잖아요! 멍석은 마당에 쫙 펼쳐졌고, 지게는 대문 옆에 서서 기다렸어요. 이제 할머니에게는 용감한 친구가 일곱이나 생겼어요.</span></span></button><button data-story="1" data-src="audio/p08.mp3"><span class="play"></span><span><span class="pg">Page 19</span><br><span class="tx">깊은 밤, 호랑이가 왔어요. 할머니! 나 왔다. 아이고 추워라. 호랑이는 아궁이 앞에서 발을 녹였어요. 그때 펑! 알밤이 불 속에서 튀어나와 호랑이 코를 탁 때렸어요.</span></span></button><button data-story="1" data-src="audio/p09.mp3"><span class="play"></span><span><span class="pg">Page 21</span><br><span class="tx">아야, 아야, 내 코! 호랑이는 코를 식히려고 물 항아리로 달려갔어요. 콱! 자라가 코를 물었어요. 아이고! 호랑이는 문밖으로 뛰어나가다 송곳을 꾹 밟았어요. 아얏!</span></span></button><button data-story="1" data-src="audio/p10.mp3"><span class="play"></span><span><span class="pg">Page 23</span><br><span class="tx">호랑이는 깡충깡충 마당으로 나왔어요. 미끄덩! 쇠똥을 밟고 미끄러졌어요. 쿵! 호랑이는 네 다리를 하늘로 쳐들고 벌러덩 넘어졌어요.</span></span></button><button data-story="1" data-src="audio/p11.mp3"><span class="play"></span><span><span class="pg">Page 25</span><br><span class="tx">쾅! 대문 지붕에서 맷돌이 떨어져 호랑이 머리를 때렸어요. 호랑이 눈앞에 별이 빙글빙글 돌았어요. 그러자 멍석이 호랑이를 김밥처럼 돌돌 말았고, 지게가 번쩍 지고 달려갔어요.</span></span></button><button data-story="1" data-src="audio/p12.mp3"><span class="play"></span><span><span class="pg">Page 27</span><br><span class="tx">지게는 강까지 달려가 호랑이를 풍덩 던졌어요. 호랑이는 멀리멀리 떠내려가 다시는 돌아오지 않았어요. 그리고 할머니는요? 팥죽을 따뜻하게 데워서 일곱 친구들과 밤새도록 맛있게 나누어 먹었답니다.</span></span></button></div>
+<h2>Korean words from the story</h2>
+<div class="words"><button class="w" data-src="audio/w1.mp3"><b>할머니</b><i>halmeoni</i><span>grandma</span></button><button class="w" data-src="audio/w2.mp3"><b>팥죽</b><i>patjuk</i><span>red bean porridge</span></button><button class="w" data-src="audio/w3.mp3"><b>밤</b><i>bam</i><span>chestnut</span></button><button class="w" data-src="audio/w4.mp3"><b>자라</b><i>jara</i><span>soft-shelled turtle</span></button><button class="w" data-src="audio/w5.mp3"><b>맷돌</b><i>maetdol</i><span>millstone</span></button><button class="w" data-src="audio/w6.mp3"><b>지게</b><i>jige</i><span>A-frame carrier</span></button></div>
+<footer>Little Korean Tales · Ganada Kids</footer>
+<script>
+const btns=[...document.querySelectorAll('button[data-src]')];let cur=null,queue=[];
+function stop(){if(cur){cur.pause();cur.currentTime=0}btns.forEach(x=>x.classList.remove('playing'))}
+function play(b,next){stop();const a=b._a;a.currentTime=0;a.play();b.classList.add('playing');cur=a;
+  a.onended=()=>{b.classList.remove('playing');if(next&&queue.length)play(queue.shift(),true)}}
+btns.forEach(b=>{b._a=new Audio(b.dataset.src);b._a.addEventListener('error',()=>{b.disabled=true});
+  b.addEventListener('click',()=>{queue=[];play(b,false)})});
+document.getElementById('all').addEventListener('click',()=>{queue=btns.filter(b=>b.dataset.story);play(queue.shift(),true)});
+</script>
+</body></html>

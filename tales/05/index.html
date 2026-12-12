@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Heungbu, Nolbu and the Magic Gourds · Little Korean Tales</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Noto Sans KR',system-ui,sans-serif;background:#FFF6EA;color:#23304A;
+     display:flex;flex-direction:column;align-items:center;padding:28px 16px}
+.series{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#6a7896;font-weight:700}
+h1{font-size:26px;margin:6px 0 2px;text-align:center}
+.kt{font-size:30px;font-weight:700;color:#C9561A}
+p.sub{color:#6b7280;margin:10px 0 18px;font-size:15px;text-align:center;max-width:420px}
+h2{font-size:18px;margin:26px 0 10px;width:100%;max-width:460px}
+.list{width:100%;max-width:460px;display:flex;flex-direction:column;gap:12px}
+.words{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;width:100%;max-width:460px}
+button{all:unset;cursor:pointer;display:flex;align-items:center;gap:14px;background:#fff;border:3px solid #23304A;
+       border-radius:18px;padding:12px 16px;box-shadow:0 4px 0 #23304A;transition:transform .08s}
+button:active,button.playing{transform:translateY(3px);box-shadow:0 1px 0 #23304A}
+button.playing{background:#FFE6D2}
+button[disabled]{opacity:.4;cursor:default}
+.play{width:42px;height:42px;border-radius:50%;background:#F08A3C;flex:none;display:flex;align-items:center;justify-content:center}
+.play:after{content:'';border-left:15px solid #fff;border-top:9px solid transparent;border-bottom:9px solid transparent;margin-left:4px}
+.pg{font-size:13px;color:#C9561A;font-weight:700}
+.tx{font-size:15px;line-height:1.6}
+.all{background:#23304A;color:#fff;justify-content:center;font-weight:700;font-size:17px}
+.all .play{background:#F08A3C}
+.w{flex-direction:column;gap:2px;padding:10px 6px;text-align:center}
+.w b{font-size:26px} .w i{font-style:normal;font-size:13px;color:#C9561A;font-weight:700} .w span{font-size:12px;color:#6b7280}
+footer{margin-top:30px;font-size:12px;color:#9ca3af;text-align:center}
+</style></head>
+<body>
+<div class="series">Little Korean Tales · Book 5</div>
+<h1>Heungbu, Nolbu and the Magic Gourds</h1>
+<div class="kt">흥부와 놀부</div>
+<p class="sub">Listen to the story in Korean. Turn the pages of your book along with the voice, or tap a page to hear just that part.</p>
+<div class="list"><button class="all" id="all"><span class="play"></span>Play the whole story</button>
+<button data-story="1" data-src="audio/title.mp3"><span class="play"></span><span class="tx"><b>흥부와 놀부</b></span></button><button data-story="1" data-src="audio/p01.mp3"><span class="play"></span><span><span class="pg">Page 5</span><br><span class="tx">옛날 옛날, 두 형제가 살았어요. 형 놀부는 부자였지만 욕심쟁이였어요. 동생 흥부는 가난했지만 마음씨가 고왔어요.</span></span></button><button data-story="1" data-src="audio/p02.mp3"><span class="play"></span><span><span class="pg">Page 7</span><br><span class="tx">놀부는 쌀과 비단이 가득한 큰 집에 살았지만 쌀 한 톨도 나누지 않았어요. 흥부가 배고픈 아이들을 위해 먹을 것을 조금만 달라고 찾아오자, 놀부는 빗자루를 휘두르며 쫓아냈어요.</span></span></button><button data-story="1" data-src="audio/p03.mp3"><span class="play"></span><span><span class="pg">Page 9</span><br><span class="tx">흥부는 아내와 아이들과 함께 작은 초가집에 살았어요. 배고플 때가 많았지만 날마다 웃으며 서로 도왔어요.</span></span></button><button data-story="1" data-src="audio/p04.mp3"><span class="play"></span><span><span class="pg">Page 11</span><br><span class="tx">어느 봄날, 제비 한 마리가 흥부네 처마 밑에 둥지를 지었어요. 그런데 아기 제비 한 마리가 둥지에서 떨어져 다리를 다쳤어요. 아이고, 가엾어라! 흥부가 말했어요.</span></span></button><button data-story="1" data-src="audio/p05.mp3"><span class="play"></span><span><span class="pg">Page 13</span><br><span class="tx">흥부는 부드러운 헝겊으로 작은 다리를 감아 주었어요. 온 가족이 아기 제비에게 먹이를 주고 따뜻하게 돌봐 주었어요. 아기 제비는 금세 튼튼해졌고, 가을이 되자 따뜻한 남쪽 나라로 날아갔어요.</span></span></button><button data-story="1" data-src="audio/p06.mp3"><span class="play"></span><span><span class="pg">Page 15</span><br><span class="tx">이듬해 봄, 제비가 돌아왔어요. 제비는 흥부 발 앞에 씨 하나를 떨어뜨렸어요. 흥부가 씨를 심자 덩굴이 쑥쑥 자라 지붕을 덮었어요. 그리고 커다란 박이 세 통이나 열렸어요.</span></span></button><button data-story="1" data-src="audio/p07.mp3"><span class="play"></span><span><span class="pg">Page 17</span><br><span class="tx">가을이 되자 흥부와 아내는 첫 번째 박을 톱으로 탔어요. 슬근슬근 톱질하세! 박 속에서 하얀 쌀이 쏟아져 나왔어요. 다 먹지도 못할 만큼 많았어요!</span></span></button><button data-story="1" data-src="audio/p08.mp3"><span class="play"></span><span><span class="pg">Page 19</span><br><span class="tx">두 번째 박에서는 금은보화와 비단이 나왔어요. 세 번째 박에서는 목수들이 나와 멋진 새 집을 지어 주었어요. 흥부네는 드디어 부자가 되었고, 마을 사람들 모두와 나누었어요.</span></span></button><button data-story="1" data-src="audio/p09.mp3"><span class="play"></span><span><span class="pg">Page 21</span><br><span class="tx">소문을 들은 놀부는 배가 아팠어요. 나도 요술 박을 갖고 싶다! 놀부는 제비 둥지를 흔들어 아기 제비를 떨어뜨렸어요. 그리고 다리를 아무렇게나 동여맸어요. 자! 이제 나한테도 씨를 가져와라!</span></span></button><button data-story="1" data-src="audio/p10.mp3"><span class="play"></span><span><span class="pg">Page 23</span><br><span class="tx">이듬해 봄, 제비는 놀부에게도 씨를 가져다주었어요. 놀부네 박은 흥부네 박보다 더 크게 자랐어요. 놀부는 손을 비볐어요. 이제 내가 세상에서 제일가는 부자가 되겠구나!</span></span></button><button data-story="1" data-src="audio/p11.mp3"><span class="play"></span><span><span class="pg">Page 25</span><br><span class="tx">그런데 놀부가 박을 타자, 심술궂은 도깨비들이 튀어나와 놀부를 꾸짖었어요. 흙탕물이 콸콸 쏟아지고, 보물은 모두 날아가 버렸어요. 결국 놀부의 큰 집도 사라지고 말았어요.</span></span></button><button data-story="1" data-src="audio/p12.mp3"><span class="play"></span><span><span class="pg">Page 27</span><br><span class="tx">흥부는 형에게 달려갔어요. 형님, 우리 집에 와서 함께 살아요. 놀부는 눈물을 흘렸어요. 아우야, 정말 미안하다. 그 뒤로 두 형제는 서로 아끼며 나란히 살았고, 제비를 만나면 늘 다정하게 대해 주었답니다.</span></span></button></div>
+<h2>Korean words from the story</h2>
+<div class="words"><button class="w" data-src="audio/w1.mp3"><b>형</b><i>hyeong</i><span>big brother</span></button><button class="w" data-src="audio/w2.mp3"><b>동생</b><i>dongsaeng</i><span>little brother or sister</span></button><button class="w" data-src="audio/w3.mp3"><b>제비</b><i>jebi</i><span>swallow</span></button><button class="w" data-src="audio/w4.mp3"><b>씨</b><i>ssi</i><span>seed</span></button><button class="w" data-src="audio/w5.mp3"><b>박</b><i>bak</i><span>gourd</span></button><button class="w" data-src="audio/w6.mp3"><b>쌀</b><i>ssal</i><span>rice</span></button></div>
+<footer>Little Korean Tales · Ganada Kids</footer>
+<script>
+const btns=[...document.querySelectorAll('button[data-src]')];let cur=null,queue=[];
+function stop(){if(cur){cur.pause();cur.currentTime=0}btns.forEach(x=>x.classList.remove('playing'))}
+function play(b,next){stop();const a=b._a;a.currentTime=0;a.play();b.classList.add('playing');cur=a;
+  a.onended=()=>{b.classList.remove('playing');if(next&&queue.length)play(queue.shift(),true)}}
+btns.forEach(b=>{b._a=new Audio(b.dataset.src);b._a.addEventListener('error',()=>{b.disabled=true});
+  b.addEventListener('click',()=>{queue=[];play(b,false)})});
+document.getElementById('all').addEventListener('click',()=>{queue=btns.filter(b=>b.dataset.story);play(queue.shift(),true)});
+</script>
+</body></html>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Two Kind Brothers · Little Korean Tales</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Noto Sans KR',system-ui,sans-serif;background:#FFF6EA;color:#23304A;
+     display:flex;flex-direction:column;align-items:center;padding:28px 16px}
+.series{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#6a7896;font-weight:700}
+h1{font-size:26px;margin:6px 0 2px;text-align:center}
+.kt{font-size:30px;font-weight:700;color:#C9561A}
+p.sub{color:#6b7280;margin:10px 0 18px;font-size:15px;text-align:center;max-width:420px}
+h2{font-size:18px;margin:26px 0 10px;width:100%;max-width:460px}
+.list{width:100%;max-width:460px;display:flex;flex-direction:column;gap:12px}
+.words{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;width:100%;max-width:460px}
+button{all:unset;cursor:pointer;display:flex;align-items:center;gap:14px;background:#fff;border:3px solid #23304A;
+       border-radius:18px;padding:12px 16px;box-shadow:0 4px 0 #23304A;transition:transform .08s}
+button:active,button.playing{transform:translateY(3px);box-shadow:0 1px 0 #23304A}
+button.playing{background:#FFE6D2}
+button[disabled]{opacity:.4;cursor:default}
+.play{width:42px;height:42px;border-radius:50%;background:#F08A3C;flex:none;display:flex;align-items:center;justify-content:center}
+.play:after{content:'';border-left:15px solid #fff;border-top:9px solid transparent;border-bottom:9px solid transparent;margin-left:4px}
+.pg{font-size:13px;color:#C9561A;font-weight:700}
+.tx{font-size:15px;line-height:1.6}
+.all{background:#23304A;color:#fff;justify-content:center;font-weight:700;font-size:17px}
+.all .play{background:#F08A3C}
+.w{flex-direction:column;gap:2px;padding:10px 6px;text-align:center}
+.w b{font-size:26px} .w i{font-style:normal;font-size:13px;color:#C9561A;font-weight:700} .w span{font-size:12px;color:#6b7280}
+footer{margin-top:30px;font-size:12px;color:#9ca3af;text-align:center}
+</style></head>
+<body>
+<div class="series">Little Korean Tales · Book 8</div>
+<h1>The Two Kind Brothers</h1>
+<div class="kt">의좋은 형제</div>
+<p class="sub">Listen to the story in Korean. Turn the pages of your book along with the voice, or tap a page to hear just that part.</p>
+<div class="list"><button class="all" id="all"><span class="play"></span>Play the whole story</button>
+<button data-story="1" data-src="audio/title.mp3"><span class="play"></span><span class="tx"><b>의좋은 형제</b></span></button><button data-story="1" data-src="audio/p01.mp3"><span class="play"></span><span><span class="pg">Page 5</span><br><span class="tx">옛날 옛날, 조용한 마을에 두 형제가 살았어요. 형과 아우는 나란히 붙은 집에 살면서 논에서 함께 일했어요.</span></span></button><button data-story="1" data-src="audio/p02.mp3"><span class="play"></span><span><span class="pg">Page 7</span><br><span class="tx">가을이 되자 벼가 누렇게 익었어요. 형제는 벼를 베어 볏단으로 묶었어요. 그리고 저마다 자기 논에 볏단을 높이 쌓았어요.</span></span></button><button data-story="1" data-src="audio/p03.mp3"><span class="play"></span><span><span class="pg">Page 9</span><br><span class="tx">그날 밤, 형은 잠이 오지 않았어요. 아우는 이제 막 장가를 들어 살림을 새로 차렸으니, 나보다 쌀이 더 필요할 거야.</span></span></button><button data-story="1" data-src="audio/p04.mp3"><span class="play"></span><span><span class="pg">Page 11</span><br><span class="tx">그래서 형은 깜깜한 밤에 살금살금 자기 볏단을 아우네 볏단 더미로 옮겼어요. 쉿! 하나, 둘, 셋, 넷. 그러고는 발끝으로 살금살금 집으로 돌아왔어요.</span></span></button><button data-story="1" data-src="audio/p05.mp3"><span class="play"></span><span><span class="pg">Page 13</span><br><span class="tx">그날 밤, 아우도 잠이 오지 않았어요. 형님은 식구가 많으니까, 나보다 쌀이 더 필요할 거야. 그래서 아우도 자기 볏단을 형네 볏단 더미로 옮겼어요.</span></span></button><button data-story="1" data-src="audio/p06.mp3"><span class="play"></span><span><span class="pg">Page 15</span><br><span class="tx">아침이 되자 형제는 저마다 자기 볏단 더미를 보고 머리를 긁적였어요. 이상하다. 둘이 똑같이 말했어요. 볏단이 어제랑 똑같잖아!</span></span></button><button data-story="1" data-src="audio/p07.mp3"><span class="play"></span><span><span class="pg">Page 17</span><br><span class="tx">그래서 다음 날 밤, 형제는 또 볏단을 옮겼어요. 그런데 아침이 되자 볏단은 또 그대로였어요! 어떻게 된 일일까? 형제는 고개를 갸웃했어요.</span></span></button><button data-story="1" data-src="audio/p08.mp3"><span class="play"></span><span><span class="pg">Page 19</span><br><span class="tx">사흘째 밤, 크고 둥근 달이 들판을 환하게 비추었어요. 형제는 또 볏단을 지고 길을 나섰어요. 그리고 길 한가운데서 딱 마주쳤어요.</span></span></button><button data-story="1" data-src="audio/p09.mp3"><span class="play"></span><span><span class="pg">Page 21</span><br><span class="tx">형님? 아우야? 형제는 서로 짊어진 볏단을 바라보았어요. 그제야 모든 걸 알게 되었어요.</span></span></button><button data-story="1" data-src="audio/p10.mp3"><span class="play"></span><span><span class="pg">Page 23</span><br><span class="tx">형제는 볏단을 내려놓고 서로를 꼭 끌어안았어요. 웃음과 눈물이 함께 났어요.</span></span></button><button data-story="1" data-src="audio/p11.mp3"><span class="play"></span><span><span class="pg">Page 25</span><br><span class="tx">그 뒤로 두 형제는 일도, 쌀도, 기쁜 일도 모두 함께 나누었어요. 두 집 식구들은 한 가족처럼 사이좋게 지냈어요.</span></span></button><button data-story="1" data-src="audio/p12.mp3"><span class="play"></span><span><span class="pg">Page 27</span><br><span class="tx">한국 사람들은 지금도 의좋은 형제 이야기를 전해요. 아주 먼 옛날 정말 있었던 일이라고 말하는 사람들도 있대요. 여러분은 어떻게 생각해요?</span></span></button></div>
+<h2>Korean words from the story</h2>
+<div class="words"><button class="w" data-src="audio/w1.mp3"><b>형</b><i>hyeong</i><span>big brother</span></button><button class="w" data-src="audio/w2.mp3"><b>아우</b><i>au</i><span>little brother</span></button><button class="w" data-src="audio/w3.mp3"><b>가을</b><i>gaeul</i><span>autumn</span></button><button class="w" data-src="audio/w4.mp3"><b>볏단</b><i>byeotdan</i><span>rice bundle</span></button><button class="w" data-src="audio/w5.mp3"><b>달</b><i>dal</i><span>moon</span></button><button class="w" data-src="audio/w6.mp3"><b>쌀</b><i>ssal</i><span>rice</span></button></div>
+<footer>Little Korean Tales · Ganada Kids</footer>
+<script>
+const btns=[...document.querySelectorAll('button[data-src]')];let cur=null,queue=[];
+function stop(){if(cur){cur.pause();cur.currentTime=0}btns.forEach(x=>x.classList.remove('playing'))}
+function play(b,next){stop();const a=b._a;a.currentTime=0;a.play();b.classList.add('playing');cur=a;
+  a.onended=()=>{b.classList.remove('playing');if(next&&queue.length)play(queue.shift(),true)}}
+btns.forEach(b=>{b._a=new Audio(b.dataset.src);b._a.addEventListener('error',()=>{b.disabled=true});
+  b.addEventListener('click',()=>{queue=[];play(b,false)})});
+document.getElementById('all').addEventListener('click',()=>{queue=btns.filter(b=>b.dataset.story);play(queue.shift(),true)});
+</script>
+</body></html>
