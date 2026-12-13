@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>At Home · My First Korean Words</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Noto Sans KR',system-ui,sans-serif;background:#FFF6EA;color:#23304A;
+     display:flex;flex-direction:column;align-items:center;padding:28px 14px}
+.series{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#6a7896;font-weight:700}
+h1{font-size:26px;margin:6px 0 2px;text-align:center}
+.kt{font-size:28px;font-weight:700;color:#C9561A}
+p.sub{color:#6b7280;margin:10px 0 18px;font-size:15px;text-align:center;max-width:440px}
+h2{font-size:17px;margin:24px 0 10px;width:100%;max-width:480px;display:flex;gap:8px;align-items:center}
+h2 i{width:12px;height:12px;border-radius:50%;display:inline-block}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:10px;width:100%;max-width:480px}
+button{all:unset;cursor:pointer;background:#fff;border:3px solid #23304A;border-radius:18px;box-shadow:0 4px 0 #23304A;
+       transition:transform .08s;display:flex;flex-direction:column;align-items:center;padding:8px 6px 10px;text-align:center}
+button:active,button.playing{transform:translateY(3px);box-shadow:0 1px 0 #23304A}
+button.playing{background:#FFE6D2}
+button img{width:96px;height:96px;object-fit:contain}
+button b{font-size:26px;line-height:1.2} button em{font-style:normal;font-size:13px;color:#C9561A;font-weight:700}
+button span{font-size:12px;color:#6b7280} button small{font-size:14px;margin-top:4px;color:#23304A}
+.all{background:#23304A;color:#fff;flex-direction:row;justify-content:center;gap:10px;font-weight:700;font-size:16px;
+     width:100%;max-width:480px;padding:14px}
+.row{flex-direction:row;justify-content:space-between;width:100%;max-width:480px;padding:10px 16px;margin-bottom:8px}
+.row b{font-size:20px} .row span{text-align:right}
+footer{margin-top:30px;font-size:12px;color:#9ca3af;text-align:center}
+</style></head>
+<body>
+<div class="series">My First Korean Words · Book 7</div>
+<h1>At Home</h1>
+<div class="kt">우리 집</div>
+<p class="sub">Tap a word to hear it in Korean, then hear it in a short sentence. Say it back!</p>
+<button class="all" id="all">▶ Play all 24 words</button>
+<h2><i style="background:#F08A3C"></i>Around the house · 집 안</h2><div class="cards"><button data-w="1" data-a="audio/w01.mp3 audio/s01.mp3"><img src="pics/jip.jpg" alt=""><b>집</b><em>jip</em><span>house</span><small>우리 집이에요.</small></button><button data-w="1" data-a="audio/w02.mp3 audio/s02.mp3"><img src="pics/mun.jpg" alt=""><b>문</b><em>mun</em><span>door</span><small>문을 똑똑 두드려요.</small></button><button data-w="1" data-a="audio/w03.mp3 audio/s03.mp3"><img src="pics/changmun.jpg" alt=""><b>창문</b><em>changmun</em><span>window</span><small>창문을 열어요.</small></button><button data-w="1" data-a="audio/w04.mp3 audio/s04.mp3"><img src="pics/uija.jpg" alt=""><b>의자</b><em>uija</em><span>chair</span><small>의자에 앉아요.</small></button><button data-w="1" data-a="audio/w05.mp3 audio/s05.mp3"><img src="pics/chaeksang.jpg" alt=""><b>책상</b><em>chaeksang</em><span>desk</span><small>책상에서 그림을 그려요.</small></button><button data-w="1" data-a="audio/w06.mp3 audio/s06.mp3"><img src="pics/sopa.jpg" alt=""><b>소파</b><em>sopa</em><span>sofa</span><small>소파가 푹신해요.</small></button></div><h2><i style="background:#D9475B"></i>In the kitchen · 부엌</h2><div class="cards"><button data-w="1" data-a="audio/w07.mp3 audio/s07.mp3"><img src="pics/naengjanggo.jpg" alt=""><b>냉장고</b><em>naengjanggo</em><span>fridge</span><small>냉장고는 차가워요.</small></button><button data-w="1" data-a="audio/w08.mp3 audio/s08.mp3"><img src="pics/siktak.jpg" alt=""><b>식탁</b><em>siktak</em><span>dining table</span><small>식탁에서 밥을 먹어요.</small></button><button data-w="1" data-a="audio/w09.mp3 audio/s09.mp3"><img src="pics/keop.jpg" alt=""><b>컵</b><em>keop</em><span>cup</span><small>컵에 물을 따라요.</small></button><button data-w="1" data-a="audio/w10.mp3 audio/s10.mp3"><img src="pics/jeopsi.jpg" alt=""><b>접시</b><em>jeopsi</em><span>plate</span><small>접시가 동그래요.</small></button><button data-w="1" data-a="audio/w11.mp3 audio/s11.mp3"><img src="pics/naembi.jpg" alt=""><b>냄비</b><em>naembi</em><span>pot</span><small>냄비가 뜨거워요.</small></button><button data-w="1" data-a="audio/w12.mp3 audio/s12.mp3"><img src="pics/jujeonja.jpg" alt=""><b>주전자</b><em>jujeonja</em><span>kettle</span><small>주전자에서 물이 끓어요.</small></button></div><h2><i style="background:#4A90C8"></i>Bedroom &amp; bath · 방과 욕실</h2><div class="cards"><button data-w="1" data-a="audio/w13.mp3 audio/s13.mp3"><img src="pics/chimdae.jpg" alt=""><b>침대</b><em>chimdae</em><span>bed</span><small>침대에서 자요.</small></button><button data-w="1" data-a="audio/w14.mp3 audio/s14.mp3"><img src="pics/begae.jpg" alt=""><b>베개</b><em>begae</em><span>pillow</span><small>베개가 말랑말랑해요.</small></button><button data-w="1" data-a="audio/w15.mp3 audio/s15.mp3"><img src="pics/ibul.jpg" alt=""><b>이불</b><em>ibul</em><span>blanket</span><small>이불을 덮어요.</small></button><button data-w="1" data-a="audio/w16.mp3 audio/s16.mp3"><img src="pics/chitsol.jpg" alt=""><b>칫솔</b><em>chitsol</em><span>toothbrush</span><small>칫솔로 이를 닦아요.</small></button><button data-w="1" data-a="audio/w17.mp3 audio/s17.mp3"><img src="pics/binu.jpg" alt=""><b>비누</b><em>binu</em><span>soap</span><small>비누 거품이 보글보글!</small></button><button data-w="1" data-a="audio/w18.mp3 audio/s18.mp3"><img src="pics/sugeon.jpg" alt=""><b>수건</b><em>sugeon</em><span>towel</span><small>수건으로 닦아요.</small></button></div><h2><i style="background:#5E9C3A"></i>My things · 내 물건</h2><div class="cards"><button data-w="1" data-a="audio/w19.mp3 audio/s19.mp3"><img src="pics/chaek.jpg" alt=""><b>책</b><em>chaek</em><span>book</span><small>책을 읽어요.</small></button><button data-w="1" data-a="audio/w20.mp3 audio/s20.mp3"><img src="pics/gong.jpg" alt=""><b>공</b><em>gong</em><span>ball</span><small>공을 던져요.</small></button><button data-w="1" data-a="audio/w21.mp3 audio/s21.mp3"><img src="pics/inhyeong.jpg" alt=""><b>인형</b><em>inhyeong</em><span>doll</span><small>인형을 꼭 안아요.</small></button><button data-w="1" data-a="audio/w22.mp3 audio/s22.mp3"><img src="pics/gabang.jpg" alt=""><b>가방</b><em>gabang</em><span>bag</span><small>가방을 메요.</small></button><button data-w="1" data-a="audio/w23.mp3 audio/s23.mp3"><img src="pics/usan.jpg" alt=""><b>우산</b><em>usan</em><span>umbrella</span><small>비 오는 날 우산을 써요.</small></button><button data-w="1" data-a="audio/w24.mp3 audio/s24.mp3"><img src="pics/keurepaseu.jpg" alt=""><b>크레파스</b><em>keurepaseu</em><span>crayons</span><small>크레파스로 색칠해요.</small></button></div>
+<h2>At home in Korea</h2>
+<button class="row" data-a="audio/c1.mp3"><b>다녀오겠습니다</b><span>danyeoogetseumnida<br>I’m off! (when you leave)</span></button><button class="row" data-a="audio/c2.mp3"><b>다녀왔습니다</b><span>danyeowatseumnida<br>I’m home!</span></button><button class="row" data-a="audio/c3.mp3"><b>어서 와</b><span>eoseo wa<br>Welcome home!</span></button><button class="row" data-a="audio/c4.mp3"><b>신발</b><span>sinbal<br>shoes</span></button><button class="row" data-a="audio/c5.mp3"><b>온돌</b><span>ondol<br>warm heated floor</span></button>
+<footer>My First Korean Words · Ganada Kids</footer>
+<script>
+const btns=[...document.querySelectorAll('button[data-a]')];let cur=null,queue=[];
+function stop(){if(cur){cur.pause();cur.currentTime=0}btns.forEach(x=>x.classList.remove('playing'));queue=[]}
+function playList(b,list,then){b.classList.add('playing');const a=new Audio(list.shift());cur=a;a.play();
+  a.onended=()=>{if(list.length)setTimeout(()=>playList(b,list,then),350);else{b.classList.remove('playing');then&&then()}}}
+function run(b,chain){playList(b,b.dataset.a.split(' '),()=>{if(chain&&queue.length)setTimeout(()=>run(queue.shift(),true),600)})}
+btns.forEach(b=>b.addEventListener('click',()=>{stop();run(b,false)}));
+document.getElementById('all').addEventListener('click',()=>{stop();queue=btns.filter(b=>b.dataset.w);run(queue.shift(),true)});
+</script>
+</body></html>

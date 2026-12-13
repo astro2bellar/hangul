@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Things That Go · My First Korean Words</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Noto Sans KR',system-ui,sans-serif;background:#FFF6EA;color:#23304A;
+     display:flex;flex-direction:column;align-items:center;padding:28px 14px}
+.series{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#6a7896;font-weight:700}
+h1{font-size:26px;margin:6px 0 2px;text-align:center}
+.kt{font-size:28px;font-weight:700;color:#C9561A}
+p.sub{color:#6b7280;margin:10px 0 18px;font-size:15px;text-align:center;max-width:440px}
+h2{font-size:17px;margin:24px 0 10px;width:100%;max-width:480px;display:flex;gap:8px;align-items:center}
+h2 i{width:12px;height:12px;border-radius:50%;display:inline-block}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:10px;width:100%;max-width:480px}
+button{all:unset;cursor:pointer;background:#fff;border:3px solid #23304A;border-radius:18px;box-shadow:0 4px 0 #23304A;
+       transition:transform .08s;display:flex;flex-direction:column;align-items:center;padding:8px 6px 10px;text-align:center}
+button:active,button.playing{transform:translateY(3px);box-shadow:0 1px 0 #23304A}
+button.playing{background:#FFE6D2}
+button img{width:96px;height:96px;object-fit:contain}
+button b{font-size:26px;line-height:1.2} button em{font-style:normal;font-size:13px;color:#C9561A;font-weight:700}
+button span{font-size:12px;color:#6b7280} button small{font-size:14px;margin-top:4px;color:#23304A}
+.all{background:#23304A;color:#fff;flex-direction:row;justify-content:center;gap:10px;font-weight:700;font-size:16px;
+     width:100%;max-width:480px;padding:14px}
+.row{flex-direction:row;justify-content:space-between;width:100%;max-width:480px;padding:10px 16px;margin-bottom:8px}
+.row b{font-size:20px} .row span{text-align:right}
+footer{margin-top:30px;font-size:12px;color:#9ca3af;text-align:center}
+</style></head>
+<body>
+<div class="series">My First Korean Words · Book 8</div>
+<h1>Things That Go</h1>
+<div class="kt">탈것</div>
+<p class="sub">Tap a word to hear it in Korean, then hear it in a short sentence. Say it back!</p>
+<button class="all" id="all">▶ Play all 24 words</button>
+<h2><i style="background:#F08A3C"></i>On the road · 길에서</h2><div class="cards"><button data-w="1" data-a="audio/w01.mp3 audio/s01.mp3"><img src="pics/jadongcha.jpg" alt=""><b>자동차</b><em>jadongcha</em><span>car</span><small>자동차가 부릉부릉!</small></button><button data-w="1" data-a="audio/w02.mp3 audio/s02.mp3"><img src="pics/beoseu.jpg" alt=""><b>버스</b><em>beoseu</em><span>bus</span><small>버스를 타요.</small></button><button data-w="1" data-a="audio/w03.mp3 audio/s03.mp3"><img src="pics/taeksi.jpg" alt=""><b>택시</b><em>taeksi</em><span>taxi</span><small>택시를 불러요.</small></button><button data-w="1" data-a="audio/w04.mp3 audio/s04.mp3"><img src="pics/teureok.jpg" alt=""><b>트럭</b><em>teureok</em><span>truck</span><small>트럭이 짐을 실어요.</small></button><button data-w="1" data-a="audio/w05.mp3 audio/s05.mp3"><img src="pics/jajeongeo.jpg" alt=""><b>자전거</b><em>jajeongeo</em><span>bicycle</span><small>따르릉! 자전거가 지나가요.</small></button><button data-w="1" data-a="audio/w06.mp3 audio/s06.mp3"><img src="pics/otobai.jpg" alt=""><b>오토바이</b><em>otobai</em><span>motorcycle</span><small>오토바이가 빨라요.</small></button><button data-w="1" data-a="audio/w07.mp3 audio/s07.mp3"><img src="pics/kikbodeu.jpg" alt=""><b>킥보드</b><em>kikbodeu</em><span>scooter</span><small>킥보드를 쌩쌩 타요.</small></button><button data-w="1" data-a="audio/w08.mp3 audio/s08.mp3"><img src="pics/yumocha.jpg" alt=""><b>유모차</b><em>yumocha</em><span>stroller</span><small>아기가 유모차에 타요.</small></button></div><h2><i style="background:#D9475B"></i>Busy helpers · 일하는 차</h2><div class="cards"><button data-w="1" data-a="audio/w09.mp3 audio/s09.mp3"><img src="pics/sobangcha.jpg" alt=""><b>소방차</b><em>sobangcha</em><span>fire truck</span><small>소방차는 빨간색이에요.</small></button><button data-w="1" data-a="audio/w10.mp3 audio/s10.mp3"><img src="pics/gugeupcha.jpg" alt=""><b>구급차</b><em>gugeupcha</em><span>ambulance</span><small>구급차가 삐뽀삐뽀!</small></button><button data-w="1" data-a="audio/w11.mp3 audio/s11.mp3"><img src="pics/gyeongchalcha.jpg" alt=""><b>경찰차</b><em>gyeongchalcha</em><span>police car</span><small>경찰차가 출동해요.</small></button><button data-w="1" data-a="audio/w12.mp3 audio/s12.mp3"><img src="pics/gulchakgi.jpg" alt=""><b>굴착기</b><em>gulchakgi</em><span>excavator</span><small>굴착기가 땅을 파요.</small></button><button data-w="1" data-a="audio/w13.mp3 audio/s13.mp3"><img src="pics/teuraekteo.jpg" alt=""><b>트랙터</b><em>teuraekteo</em><span>tractor</span><small>트랙터가 밭을 갈아요.</small></button></div><h2><i style="background:#4A90C8"></i>Rails, sky &amp; space · 철길과 하늘</h2><div class="cards"><button data-w="1" data-a="audio/w14.mp3 audio/s14.mp3"><img src="pics/gicha.jpg" alt=""><b>기차</b><em>gicha</em><span>train</span><small>기차가 칙칙폭폭!</small></button><button data-w="1" data-a="audio/w15.mp3 audio/s15.mp3"><img src="pics/jihacheol.jpg" alt=""><b>지하철</b><em>jihacheol</em><span>subway</span><small>지하철은 땅속으로 달려요.</small></button><button data-w="1" data-a="audio/w16.mp3 audio/s16.mp3"><img src="pics/bihaenggi.jpg" alt=""><b>비행기</b><em>bihaenggi</em><span>airplane</span><small>비행기가 하늘을 날아요.</small></button><button data-w="1" data-a="audio/w17.mp3 audio/s17.mp3"><img src="pics/hellikopteo.jpg" alt=""><b>헬리콥터</b><em>hellikopteo</em><span>helicopter</span><small>헬리콥터가 두두두 날아요.</small></button><button data-w="1" data-a="audio/w18.mp3 audio/s18.mp3"><img src="pics/yeolgigu.jpg" alt=""><b>열기구</b><em>yeolgigu</em><span>hot air balloon</span><small>열기구가 둥실둥실 떠요.</small></button><button data-w="1" data-a="audio/w19.mp3 audio/s19.mp3"><img src="pics/roket.jpg" alt=""><b>로켓</b><em>roket</em><span>rocket</span><small>로켓이 우주로 가요!</small></button></div><h2><i style="background:#5E9C3A"></i>On the water · 물 위에서</h2><div class="cards"><button data-w="1" data-a="audio/w20.mp3 audio/s20.mp3"><img src="pics/bae.jpg" alt=""><b>배</b><em>bae</em><span>ship</span><small>배가 바다를 건너요.</small></button><button data-w="1" data-a="audio/w21.mp3 audio/s21.mp3"><img src="pics/yoteu.jpg" alt=""><b>요트</b><em>yoteu</em><span>sailboat</span><small>요트가 바람을 타요.</small></button><button data-w="1" data-a="audio/w22.mp3 audio/s22.mp3"><img src="pics/jamsuham.jpg" alt=""><b>잠수함</b><em>jamsuham</em><span>submarine</span><small>잠수함이 바닷속으로 들어가요.</small></button><button data-w="1" data-a="audio/w23.mp3 audio/s23.mp3"><img src="pics/kanu.jpg" alt=""><b>카누</b><em>kanu</em><span>canoe</span><small>카누를 타고 노를 저어요.</small></button><button data-w="1" data-a="audio/w24.mp3 audio/s24.mp3"><img src="pics/ttenmok.jpg" alt=""><b>뗏목</b><em>ttenmok</em><span>raft</span><small>뗏목을 타고 강을 건너요.</small></button></div>
+<h2>Getting around in Korea</h2>
+<button class="row" data-a="audio/c1.mp3"><b>출발!</b><span>chulbal<br>Let’s go!</span></button><button class="row" data-a="audio/c2.mp3"><b>도착!</b><span>dochak<br>We’re here!</span></button><button class="row" data-a="audio/c3.mp3"><b>안전벨트</b><span>anjeonbelteu<br>seat belt</span></button><button class="row" data-a="audio/c4.mp3"><b>정류장</b><span>jeongnyujang<br>bus stop</span></button><button class="row" data-a="audio/c5.mp3"><b>교통카드</b><span>gyotongkadeu<br>transit card</span></button>
+<footer>My First Korean Words · Ganada Kids</footer>
+<script>
+const btns=[...document.querySelectorAll('button[data-a]')];let cur=null,queue=[];
+function stop(){if(cur){cur.pause();cur.currentTime=0}btns.forEach(x=>x.classList.remove('playing'));queue=[]}
+function playList(b,list,then){b.classList.add('playing');const a=new Audio(list.shift());cur=a;a.play();
+  a.onended=()=>{if(list.length)setTimeout(()=>playList(b,list,then),350);else{b.classList.remove('playing');then&&then()}}}
+function run(b,chain){playList(b,b.dataset.a.split(' '),()=>{if(chain&&queue.length)setTimeout(()=>run(queue.shift(),true),600)})}
+btns.forEach(b=>b.addEventListener('click',()=>{stop();run(b,false)}));
+document.getElementById('all').addEventListener('click',()=>{stop();queue=btns.filter(b=>b.dataset.w);run(queue.shift(),true)});
+</script>
+</body></html>
