@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Korean Word Games · My First Korean Words</title>
+<style>
+:root{--cream:#FFF6EA;--ink:#22304A;--org:#F08A3C;--ok:#5E9C3A;--no:#D9475B}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;font-family:"Noto Sans KR",system-ui,sans-serif;background:#FFE7A8;color:var(--ink);min-height:100vh}
+header{display:flex;align-items:center;gap:12px;padding:14px 18px;background:#fff8;flex-wrap:wrap}
+header h1{font-size:20px;margin:0;flex:1}
+header a{color:var(--ink);font-size:14px}
+.stars{font-weight:700;font-size:18px}
+nav{display:flex;gap:10px;justify-content:center;padding:16px;flex-wrap:wrap}
+nav button{border:0;border-radius:16px;padding:12px 18px;font-size:16px;font-weight:700;background:#fff;color:var(--ink);cursor:pointer;box-shadow:0 2px 0 #0002}
+nav button.on{background:var(--org);color:#fff}
+main{max-width:720px;margin:0 auto;padding:0 14px 40px}
+.q{text-align:center;margin:8px 0 16px;font-size:18px}
+.big{border:0;background:var(--org);color:#fff;font-size:22px;font-weight:700;border-radius:50px;padding:14px 26px;cursor:pointer;box-shadow:0 3px 0 #0003}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.card{border:4px solid #fff;background:var(--cream);border-radius:20px;padding:8px;cursor:pointer;text-align:center;font-size:30px;font-weight:800;color:var(--ink);box-shadow:0 3px 0 #0002;transition:transform .15s}
+.card img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:14px;display:block}
+.card.ok{border-color:var(--ok);transform:scale(1.04)}
+.card.no{border-color:var(--no);animation:shake .3s}
+@keyframes shake{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+.pic{display:block;width:min(240px,52vw);margin:0 auto 12px;border-radius:20px;border:4px solid #fff}
+.words{display:grid;gap:12px}
+.words .card{padding:10px}
+.words .card small{display:block;font-size:14px;font-weight:400;color:#667}
+.mem{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.tile{aspect-ratio:1;border:0;border-radius:14px;cursor:pointer;background:var(--org);font-size:clamp(16px,5vw,28px);font-weight:800;color:var(--ink);padding:4px;box-shadow:0 3px 0 #0003;overflow:hidden}
+.tile.up,.tile.done{background:var(--cream)}
+.tile.done{outline:4px solid var(--ok);cursor:default}
+.tile img{width:100%;height:100%;object-fit:cover;border-radius:10px}
+.tile:not(.up):not(.done)>*{visibility:hidden}
+.msg{text-align:center;font-size:24px;font-weight:800;margin:18px 0;min-height:32px}
+</style></head><body>
+<header><h1 id="title">Korean Word Games</h1><span class="stars">⭐ <span id="score">0</span></span><a id="back" href="./">← Word list</a></header>
+<nav>
+<button data-g="listen" class="on">👂 Listen &amp; find</button>
+<button data-g="read">🔤 Which word?</button>
+<button data-g="memory">🃏 Memory</button>
+</nav>
+<main id="app"><p class="q">Loading…</p></main>
+<script>
+const book = (new URLSearchParams(location.search).get("b") || "01").replace(/\D/g, "").slice(0, 2);
+const base = book + "/";
+document.getElementById("back").href = base;
+let W = [], score = +localStorage["kwg" + book] || 0, game = "listen";
+const app = document.getElementById("app"), $score = document.getElementById("score");
+$score.textContent = score;
+const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.random() * (i + 1) | 0; [a[i], a[j]] = [a[j], a[i]] } return a };
+const pick = (n, keep) => shuffle(W.filter(w => w !== keep)).slice(0, n - (keep ? 1 : 0)).concat(keep ? [keep] : []);
+let audio, run = 0;
+const later = (f, ms) => { const r = run; setTimeout(() => r === run && f(), ms) };
+const play = src => { if (audio) audio.pause(); audio = new Audio(base + src); audio.play().catch(() => { }); return audio };
+const star = () => { score++; localStorage["kwg" + book] = score; $score.textContent = score };
+const ding = ok => { try { const c = new (window.AudioContext || webkitAudioContext)(), o = c.createOscillator(), g = c.createGain(); o.frequency.value = ok ? 880 : 200; g.gain.value = .08; o.connect(g); g.connect(c.destination); o.start(); o.stop(c.currentTime + (ok ? .15 : .25)) } catch (e) { } };
+
+function listen() {
+  const ans = W[Math.random() * W.length | 0], opts = shuffle(pick(4, ans));
+  app.innerHTML = `<p class="q"><button class="big" id="hear">🔊 Listen</button><br><br>Tap the picture you hear!</p><div class="grid">${opts.map((w, i) => `<button class="card" data-i="${i}"><img src="${base + w.pic}" alt=""></button>`).join("")}</div><p class="msg" id="msg"></p>`;
+  const hear = () => play(ans.word);
+  document.getElementById("hear").onclick = hear; hear();
+  let tries = 0;
+  app.querySelectorAll(".card").forEach(b => b.onclick = () => {
+    const w = opts[b.dataset.i];
+    if (w === ans) { b.classList.add("ok"); ding(1); if (!tries) star(); document.getElementById("msg").textContent = "잘했어요! " + ans.ko; play(ans.sent).onended = () => later(listen, 400); app.querySelectorAll(".card").forEach(c => c.onclick = null) }
+    else { tries++; b.classList.remove("no"); void b.offsetWidth; b.classList.add("no"); ding(0) }
+  });
+}
+
+function read() {
+  const ans = W[Math.random() * W.length | 0], opts = shuffle(pick(3, ans));
+  app.innerHTML = `<p class="q">What is this in Korean?</p><img class="pic" src="${base + ans.pic}" alt=""><div class="words">${opts.map((w, i) => `<button class="card" data-i="${i}">${w.ko}<small>${w.rom}</small></button>`).join("")}</div><p class="msg" id="msg"></p>`;
+  let tries = 0;
+  app.querySelectorAll(".card").forEach(b => b.onclick = () => {
+    const w = opts[b.dataset.i];
+    if (w === ans) { b.classList.add("ok"); ding(1); if (!tries) star(); document.getElementById("msg").textContent = "맞아요! " + ans.en; play(ans.word).onended = () => later(read, 600); app.querySelectorAll(".card").forEach(c => c.onclick = null) }
+    else { tries++; b.classList.remove("no"); void b.offsetWidth; b.classList.add("no"); ding(0); play(w.word) }
+  });
+}
+
+function memory() {
+  const set = shuffle(W).slice(0, 6);
+  const tiles = shuffle(set.flatMap((w, k) => [{ k, html: `<img src="${base + w.pic}" alt="">` }, { k, html: `<span>${w.ko}</span>` }]));
+  app.innerHTML = `<p class="q">Find the picture and its Korean word!</p><div class="mem">${tiles.map((t, i) => `<button class="tile" data-i="${i}">${t.html}</button>`).join("")}</div><p class="msg" id="msg"></p>`;
+  const els = [...app.querySelectorAll(".tile")];
+  let open = [], left = 6, lock = false;
+  els.forEach(b => b.onclick = () => {
+    if (lock || b.classList.contains("up") || b.classList.contains("done")) return;
+    b.classList.add("up"); open.push(b);
+    if (open.length < 2) return;
+    const [a, c] = open, ta = tiles[a.dataset.i], tc = tiles[c.dataset.i];
+    if (ta.k === tc.k && a !== c) {
+      a.classList.add("done"); c.classList.add("done"); open = []; ding(1); star(); play(set[ta.k].word);
+      if (!--left) { document.getElementById("msg").innerHTML = `🎉 다 찾았어요! <br><button class="big" id="again">Play again</button>`; document.getElementById("again").onclick = memory }
+    } else { lock = true; ding(0); later(() => { a.classList.remove("up"); c.classList.remove("up"); open = []; lock = false }, 900) }
+  });
+}
+
+const games = { listen, read, memory };
+document.querySelectorAll("nav button").forEach(b => b.onclick = () => {
+  document.querySelectorAll("nav button").forEach(x => x.classList.toggle("on", x === b));
+  game = b.dataset.g; run++; if (audio) audio.pause(); games[game]();
+});
+
+// Words come straight from the book's listening page, so every book works with no extra data.
+fetch(base + "index.html").then(r => r.text()).then(t => {
+  const d = new DOMParser().parseFromString(t, "text/html");
+  W = [...d.querySelectorAll("button[data-w]")].map(b => {
+    const [word, sent] = b.dataset.a.split(" ");
+    return { word, sent, pic: b.querySelector("img").getAttribute("src"), ko: b.querySelector("b").textContent, rom: b.querySelector("em").textContent, en: b.querySelector("span").textContent };
+  });
+  const h = d.querySelector("h1"); if (h) document.getElementById("title").textContent = h.textContent + " · Games";
+  if (W.length < 6) throw 0;
+  games[game]();
+}).catch(() => app.innerHTML = '<p class="q">Could not load this book.</p>');
+</script>
+</body></html>
