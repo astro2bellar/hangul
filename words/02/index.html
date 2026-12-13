@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Animal Friends · My First Korean Words</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Noto Sans KR',system-ui,sans-serif;background:#FFF6EA;color:#23304A;
+     display:flex;flex-direction:column;align-items:center;padding:28px 14px}
+.series{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#6a7896;font-weight:700}
+h1{font-size:26px;margin:6px 0 2px;text-align:center}
+.kt{font-size:28px;font-weight:700;color:#C9561A}
+p.sub{color:#6b7280;margin:10px 0 18px;font-size:15px;text-align:center;max-width:440px}
+h2{font-size:17px;margin:24px 0 10px;width:100%;max-width:480px;display:flex;gap:8px;align-items:center}
+h2 i{width:12px;height:12px;border-radius:50%;display:inline-block}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:10px;width:100%;max-width:480px}
+button{all:unset;cursor:pointer;background:#fff;border:3px solid #23304A;border-radius:18px;box-shadow:0 4px 0 #23304A;
+       transition:transform .08s;display:flex;flex-direction:column;align-items:center;padding:8px 6px 10px;text-align:center}
+button:active,button.playing{transform:translateY(3px);box-shadow:0 1px 0 #23304A}
+button.playing{background:#FFE6D2}
+button img{width:96px;height:96px;object-fit:contain}
+button b{font-size:26px;line-height:1.2} button em{font-style:normal;font-size:13px;color:#C9561A;font-weight:700}
+button span{font-size:12px;color:#6b7280} button small{font-size:14px;margin-top:4px;color:#23304A}
+.all{background:#23304A;color:#fff;flex-direction:row;justify-content:center;gap:10px;font-weight:700;font-size:16px;
+     width:100%;max-width:480px;padding:14px}
+.row{flex-direction:row;justify-content:space-between;width:100%;max-width:480px;padding:10px 16px;margin-bottom:8px}
+.row b{font-size:20px} .row span{text-align:right}
+footer{margin-top:30px;font-size:12px;color:#9ca3af;text-align:center}
+</style></head>
+<body>
+<div class="series">My First Korean Words · Book 2</div>
+<h1>Animal Friends</h1>
+<div class="kt">동물 친구들</div>
+<p class="sub">Tap a word to hear it in Korean, then hear it in a short sentence. Say it back!</p>
+<button class="all" id="all">▶ Play all 24 words</button>
+<h2><i style="background:#F08A3C"></i>Home &amp; farm · 집과 농장</h2><div class="cards"><button data-w="1" data-a="audio/w01.mp3 audio/s01.mp3"><img src="pics/gae.jpg" alt=""><b>개</b><em>gae</em><span>dog</span><small>개가 멍멍 짖어요.</small></button><button data-w="1" data-a="audio/w02.mp3 audio/s02.mp3"><img src="pics/goyangi.jpg" alt=""><b>고양이</b><em>goyangi</em><span>cat</span><small>고양이가 야옹 울어요.</small></button><button data-w="1" data-a="audio/w03.mp3 audio/s03.mp3"><img src="pics/tokki.jpg" alt=""><b>토끼</b><em>tokki</em><span>rabbit</span><small>토끼가 깡충깡충 뛰어요.</small></button><button data-w="1" data-a="audio/w04.mp3 audio/s04.mp3"><img src="pics/dak.jpg" alt=""><b>닭</b><em>dak</em><span>chicken</span><small>닭이 꼬끼오 울어요.</small></button><button data-w="1" data-a="audio/w05.mp3 audio/s05.mp3"><img src="pics/so.jpg" alt=""><b>소</b><em>so</em><span>cow</span><small>소가 음매 울어요.</small></button><button data-w="1" data-a="audio/w06.mp3 audio/s06.mp3"><img src="pics/dwaeji.jpg" alt=""><b>돼지</b><em>dwaeji</em><span>pig</span><small>돼지가 꿀꿀해요.</small></button></div><h2><i style="background:#D9475B"></i>At the zoo · 동물원</h2><div class="cards"><button data-w="1" data-a="audio/w07.mp3 audio/s07.mp3"><img src="pics/horangi.jpg" alt=""><b>호랑이</b><em>horangi</em><span>tiger</span><small>호랑이가 어흥!</small></button><button data-w="1" data-a="audio/w08.mp3 audio/s08.mp3"><img src="pics/saja.jpg" alt=""><b>사자</b><em>saja</em><span>lion</span><small>사자는 힘이 세요.</small></button><button data-w="1" data-a="audio/w09.mp3 audio/s09.mp3"><img src="pics/gom.jpg" alt=""><b>곰</b><em>gom</em><span>bear</span><small>곰이 꿀을 좋아해요.</small></button><button data-w="1" data-a="audio/w10.mp3 audio/s10.mp3"><img src="pics/kokkiri.jpg" alt=""><b>코끼리</b><em>kokkiri</em><span>elephant</span><small>코끼리는 코가 길어요.</small></button><button data-w="1" data-a="audio/w11.mp3 audio/s11.mp3"><img src="pics/girin.jpg" alt=""><b>기린</b><em>girin</em><span>giraffe</span><small>기린은 목이 길어요.</small></button><button data-w="1" data-a="audio/w12.mp3 audio/s12.mp3"><img src="pics/wonsungi.jpg" alt=""><b>원숭이</b><em>wonsungi</em><span>monkey</span><small>원숭이가 바나나를 먹어요.</small></button></div><h2><i style="background:#4A90C8"></i>In the water · 물속과 물가</h2><div class="cards"><button data-w="1" data-a="audio/w13.mp3 audio/s13.mp3"><img src="pics/mulgogi.jpg" alt=""><b>물고기</b><em>mulgogi</em><span>fish</span><small>물고기가 헤엄쳐요.</small></button><button data-w="1" data-a="audio/w14.mp3 audio/s14.mp3"><img src="pics/gorae.jpg" alt=""><b>고래</b><em>gorae</em><span>whale</span><small>고래는 아주 커요.</small></button><button data-w="1" data-a="audio/w15.mp3 audio/s15.mp3"><img src="pics/geobugi.jpg" alt=""><b>거북이</b><em>geobugi</em><span>turtle</span><small>거북이 등은 딱딱해요.</small></button><button data-w="1" data-a="audio/w16.mp3 audio/s16.mp3"><img src="pics/gaeguri.jpg" alt=""><b>개구리</b><em>gaeguri</em><span>frog</span><small>개구리가 개굴개굴 울어요.</small></button><button data-w="1" data-a="audio/w17.mp3 audio/s17.mp3"><img src="pics/ori.jpg" alt=""><b>오리</b><em>ori</em><span>duck</span><small>오리가 꽥꽥 울어요.</small></button><button data-w="1" data-a="audio/w18.mp3 audio/s18.mp3"><img src="pics/ge.jpg" alt=""><b>게</b><em>ge</em><span>crab</span><small>게는 옆으로 걸어요.</small></button></div><h2><i style="background:#5E9C3A"></i>Sky &amp; garden · 하늘과 꽃밭</h2><div class="cards"><button data-w="1" data-a="audio/w19.mp3 audio/s19.mp3"><img src="pics/sae.jpg" alt=""><b>새</b><em>sae</em><span>bird</span><small>새가 짹짹 노래해요.</small></button><button data-w="1" data-a="audio/w20.mp3 audio/s20.mp3"><img src="pics/nabi.jpg" alt=""><b>나비</b><em>nabi</em><span>butterfly</span><small>나비가 팔랑팔랑 날아요.</small></button><button data-w="1" data-a="audio/w21.mp3 audio/s21.mp3"><img src="pics/beol.jpg" alt=""><b>벌</b><em>beol</em><span>bee</span><small>벌이 윙윙 날아요.</small></button><button data-w="1" data-a="audio/w22.mp3 audio/s22.mp3"><img src="pics/gaemi.jpg" alt=""><b>개미</b><em>gaemi</em><span>ant</span><small>개미는 작아요.</small></button><button data-w="1" data-a="audio/w23.mp3 audio/s23.mp3"><img src="pics/dalpaengi.jpg" alt=""><b>달팽이</b><em>dalpaengi</em><span>snail</span><small>달팽이는 천천히 가요.</small></button><button data-w="1" data-a="audio/w24.mp3 audio/s24.mp3"><img src="pics/mudangbeolle.jpg" alt=""><b>무당벌레</b><em>mudangbeolle</em><span>ladybug</span><small>무당벌레는 빨간색이에요.</small></button></div>
+<h2>What do animals say in Korean?</h2>
+<button class="row" data-a="audio/c1.mp3"><b>멍멍</b><span>meongmeong<br>woof woof (dog)</span></button><button class="row" data-a="audio/c2.mp3"><b>야옹</b><span>yaong<br>meow (cat)</span></button><button class="row" data-a="audio/c3.mp3"><b>꿀꿀</b><span>kkulkkul<br>oink oink (pig)</span></button><button class="row" data-a="audio/c4.mp3"><b>음매</b><span>eumme<br>moo (cow)</span></button><button class="row" data-a="audio/c5.mp3"><b>꼬끼오</b><span>kkokkio<br>cock-a-doodle-doo (rooster)</span></button>
+<footer>My First Korean Words · Ganada Kids</footer>
+<script>
+const btns=[...document.querySelectorAll('button[data-a]')];let cur=null,queue=[];
+function stop(){if(cur){cur.pause();cur.currentTime=0}btns.forEach(x=>x.classList.remove('playing'));queue=[]}
+function playList(b,list,then){b.classList.add('playing');const a=new Audio(list.shift());cur=a;a.play();
+  a.onended=()=>{if(list.length)setTimeout(()=>playList(b,list,then),350);else{b.classList.remove('playing');then&&then()}}}
+function run(b,chain){playList(b,b.dataset.a.split(' '),()=>{if(chain&&queue.length)setTimeout(()=>run(queue.shift(),true),600)})}
+btns.forEach(b=>b.addEventListener('click',()=>{stop();run(b,false)}));
+document.getElementById('all').addEventListener('click',()=>{stop();queue=btns.filter(b=>b.dataset.w);run(queue.shift(),true)});
+</script>
+</body></html>
